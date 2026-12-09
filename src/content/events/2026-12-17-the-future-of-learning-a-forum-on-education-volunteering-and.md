@@ -6,6 +6,9 @@ country: Serbia
 format: In-person
 summary: A forum exploring the future of education, volunteering and Artificial Intelligence (AI), with particular emphasis on sustainable development, active youth participation and preparing young people for the evolving labour market.
 registrationUrl: "https://istrazivaci.wufoo.com/forms/s1xtskqi0sct074/"
+image:
+  src: /images/events/Serbia-11.1-Poster.png
+  alt: Poster for the PATHFINDER forum in Belgrade on 17 December 2026
 ---
 
 The event will bring together young people, educators, experts, employers, institutional representatives and civil society organisations to **exchange** **experiences** and perspectives on the **future of learning and employment.**
