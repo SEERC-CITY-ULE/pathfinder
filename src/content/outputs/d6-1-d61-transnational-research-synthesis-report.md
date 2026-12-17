@@ -3,7 +3,7 @@ id: D6.1
 title: D6.1 – Transnational Research Synthesis Report
 summary: Explore key findings from the five PATHFINDER partner countries and shared research priorities on AI, youth employability, skills development and an inclusive future of work.
 featured: true
-fileUrl: /files/d6-1-d61-transnational-research-synthesis-and-shared-research-age.pdf
+fileUrl: /files/D6.1-Transnational.pdf
 ---
 
 Drawing on national research conducted in Bosnia and Herzegovina, Bulgaria, Greece, Serbia and Slovakia, the transnational research synthesis combines the perspectives of **206 young people** and **142 employers** with insights from five national participatory dialogues.
